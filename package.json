@@ -18,7 +18,7 @@
     "sync:version": "git pull && node scripts/sync-version.js && git add package.json && git commit -m \"build: update version\""
   },
   "engines": {
-    "node": ">=22.12"
+    "node": "^26.13"
   },
   "dependencies": {
     "@astrojs/mdx": "^8.1.1",
